@@ -1,0 +1,17 @@
+.pydeps/
+__pycache__/
+work/
+
+*.log
+*.db
+.tmp_*
+
+falcon9_wikipedia_snapshot.html
+Build_a_Dashboard_Application_with_Plotly_Dash.pdf
+
+dataset_part_1.csv
+dataset_part_2.csv
+dataset_part_3.csv
+Spacex.csv
+spacex_launch_dash.csv
+spacex_launch_geo.csv
